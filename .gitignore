@@ -1,0 +1,23 @@
+# Build and test output
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.trx
+*.log
+log_*.txt
+
+# IDE data and user settings
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+*.pfx
+.DS_Store
+Thumbs.db
