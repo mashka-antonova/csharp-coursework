@@ -21,6 +21,14 @@ A console simulation of an order-processing queue with 1–3 workers. Orders are
 
 ## Run / Запуск
 
-The original project manifests and `config.json` are pending. The configuration must include `OrderCount`, `GenerationDelay`, `GenerationRandomDelay`, `ProcessingDelay` and `ProcessingRandomDelay`; the code validates these settings. The program expects the file alongside its executable.
+Requires .NET 10 SDK. Run from the repository root. / Требуется .NET 10 SDK. Команда выполняется из корневой папки репозитория.
 
-Оригинальные файлы проектов и `config.json` будут добавлены позже. Конфигурация должна содержать перечисленные параметры и находиться рядом с исполняемым файлом; их проверяет конфигурационный модуль.
+```bash
+dotnet run --project lab-02-warehouse-simulation/WarehouseSystem.App/WarehouseSystem.App.csproj
+```
+
+Choose 1–3 workers when prompted. The original [config.json](WarehouseSystem.App/config.json) is copied to the build output by the project file. Adjust the order count and generation/processing delays (milliseconds) before launching if needed. Logs are created alongside the executable and are excluded from version control.
+
+Введите количество сотрудников от 1 до 3. Оригинальный [config.json](WarehouseSystem.App/config.json) автоматически копируется в папку сборки. При необходимости измените число заказов и задержки генерации/обработки (в миллисекундах) до запуска. Логи создаются рядом с исполняемым файлом и исключены из Git.
+
+The configuration and project references have been validated; running the application from this repository has not been verified. / Конфигурация и ссылки между проектами проверены; запуск приложения из этого репозитория пока не проверялся.

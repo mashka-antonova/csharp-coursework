@@ -28,8 +28,14 @@ The directory numbering follows the supplied archive. These are university exerc
 
 Нумерация папок соответствует переданному архиву. Это учебные работы, а не готовые промышленные системы.
 
+### Getting started / Запуск
+
+Install the .NET 10 SDK. The original project files (`.csproj`) and warehouse configuration are included. Open the individual projects in your IDE or follow the `dotnet` commands in each project's README. No solution file is required for these commands.
+
+Установите .NET 10 SDK. Оригинальные файлы проектов (`.csproj`) и конфигурация склада включены. Откройте проекты в IDE или используйте команды `dotnet` из README каждой работы; для этих команд файл решения не требуется.
+
 ### Build status / Статус сборки
 
-This snapshot contains the supplied source files only. Original `.csproj` and `.sln` files (and the warehouse simulator's `config.json`) were not included in the archive and will be added when available. The projects have not been built or tested from this repository.
+Project XML, local project references and warehouse configuration have been checked. Package restoration, compilation and automated tests have not been run in this repository.
 
-В этой версии опубликованы предоставленные исходники. Оригинальные файлы `.csproj`, `.sln` и `config.json` симулятора склада отсутствовали в архиве; они будут добавлены позже. Сборка и тесты из этого репозитория пока не выполнялись.
+Проверены XML-файлы проектов, ссылки между проектами и параметры склада. Восстановление NuGet-пакетов, сборка и автоматические тесты из этого репозитория пока не выполнялись.

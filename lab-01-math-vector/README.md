@@ -21,6 +21,13 @@ An object-oriented vector library with an interface, arithmetic operations, oper
 
 ## Build and test / Сборка и тестирование
 
-The original solution and project manifests are pending; the C# sources and tests are included. Once those files are restored, use the .NET SDK to build the solution and run `dotnet test`.
+Requires .NET 10 SDK. Run the following commands from the repository root. / Требуется .NET 10 SDK. Команды выполняются из корневой папки репозитория.
 
-Оригинальные файлы решения и проектов будут добавлены позже. Сейчас доступны исходники и тесты. После восстановления файлов сборки выполните сборку и `dotnet test`.
+```bash
+dotnet run --project lab-01-math-vector/VectorDemo/VectorDemo.csproj
+dotnet test lab-01-math-vector/LinearAlgebra.Tests/LinearAlgebra.Tests.csproj
+```
+
+The test suite uses xUnit; dependencies are specified in the original project files. Compilation and test execution have not been verified in this repository.
+
+Тесты используют xUnit, зависимости указаны в оригинальных файлах проектов. Сборка и запуск тестов из этого репозитория пока не проверялись.

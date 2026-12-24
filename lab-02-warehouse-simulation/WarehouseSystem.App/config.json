@@ -1,0 +1,7 @@
+{
+  "OrderCount": 10,
+  "GenerationDelay": 500,
+  "GenerationRandomDelay": 0,
+  "ProcessingDelay": 2000,
+  "ProcessingRandomDelay": 0
+}
